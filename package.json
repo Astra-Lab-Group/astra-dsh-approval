@@ -1,7 +1,7 @@
 {
   "name": "@astra-lab-group/astra-dsh-approval",
   "description": "The Astra Harness approval decision chain: rules, a deterministic model source, and a record for every decision",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",
